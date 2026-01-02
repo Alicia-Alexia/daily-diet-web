@@ -25,7 +25,7 @@ interface EditMealModalProps {
     id: string;
     name: string;
     description: string;
-    date: number; 
+    date: number | string; 
     is_on_diet: number | boolean;
   } | null;
 }
